@@ -1,5 +1,5 @@
 # cailianshe-scrper
-用于抓取财联社电报。
+给我的openclaw用于抓取财联社电报的skilll，可以稳定输出。
 
 ## 脚本
 新增 `cls_telegraph_scraper.py`，默认只依赖 Python 标准库。
